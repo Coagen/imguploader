@@ -1,0 +1,19 @@
+.container {
+  width: 90%;
+  height: 100%;
+  margin: 3rem auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+.cloudImg {
+  position: relative;
+  gap: 2rem;
+
+  height: 300px;
+  /* object-fit: contain; */
+  border: 1px solid; /* set thickness */
+  border-image: linear-gradient(90deg, #f9572a, #ffc905) 1;
+  cursor: pointer;
+}
